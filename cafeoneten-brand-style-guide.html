@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cafe OneTen — Brand Style Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@200;300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      /* ── Primary Palette ── */
+      --gold:          #C8952A;   /* amber script from launch poster */
+      --gold-light:    #E8B84B;   /* warm highlight gold */
+      --gold-deep:     #9A6E18;   /* deep pressed gold */
+      --cream:         #F7F2E6;   /* poster background / logo disc */
+      --cream-warm:    #EDE4D0;   /* interior plaster warm */
+      --espresso:      #1C120A;   /* logo text dark, furniture */
+      --espresso-mid:  #3B2A18;   /* mid brown, menu text */
+      --sand:          #D4C09A;   /* wall texture, table surface */
+      --sage:          #6B7C5A;   /* tropical foliage green */
+      --marble:        #F5F3EF;   /* plate / food surface white */
+      --charcoal:      #2C2825;   /* body copy */
+
+      /* ── Type ── */
+      --font-script:  'Dancing Script', cursive;
+      --font-serif:   'Cormorant Garamond', Georgia, serif;
+      --font-sans:    'Jost', 'Helvetica Neue', Arial, sans-serif;
+
+      /* ── Spacing ── */
+      --sp-xs:  4px;
+      --sp-sm:  8px;
+      --sp-md:  16px;
+      --sp-lg:  32px;
+      --sp-xl:  64px;
+      --sp-2xl: 96px;
+
+      /* ── Elevation ── */
+      --shadow-sm: 0 2px 8px rgba(28,18,10,.08);
+      --shadow-md: 0 6px 24px rgba(28,18,10,.12);
+      --shadow-lg: 0 16px 48px rgba(28,18,10,.16);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--cream);
+      color: var(--charcoal);
+      font-family: var(--font-sans);
+      font-weight: 300;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky; top: 0; z-index: 100;
+      background: var(--espresso);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 var(--sp-xl);
+      height: 60px;
+      box-shadow: var(--shadow-md);
+    }
+    nav .brand {
+      font-family: var(--font-script);
+      font-size: 1.6rem;
+      color: var(--gold);
+      letter-spacing: .5px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex; gap: var(--sp-lg);
+    }
+    nav ul a {
+      font-family: var(--font-sans);
+      font-size: .72rem;
+      font-weight: 500;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--sand);
+      text-decoration: none;
+      transition: color .2s;
+    }
+    nav ul a:hover { color: var(--gold-light); }
+
+    /* ── SECTIONS ── */
+    section { padding: var(--sp-2xl) var(--sp-xl); max-width: 1160px; margin: 0 auto; }
+    section + section { border-top: 1px solid rgba(28,18,10,.08); }
+
+    .section-label {
+      font-family: var(--font-sans);
+      font-size: .65rem;
+      font-weight: 600;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: var(--sp-sm);
+    }
+    h1 {
+      font-family: var(--font-script);
+      font-size: clamp(2.8rem, 6vw, 5rem);
+      color: var(--espresso);
+      line-height: 1.1;
+      font-weight: 700;
+    }
+    h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(1.5rem, 3vw, 2.4rem);
+      font-weight: 300;
+      font-style: italic;
+      color: var(--espresso);
+      margin-bottom: var(--sp-lg);
+    }
+    h3 {
+      font-family: var(--font-sans);
+      font-size: .75rem;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--espresso-mid);
+      margin-bottom: var(--sp-md);
+    }
+    p { max-width: 680px; color: var(--espresso-mid); margin-bottom: var(--sp-md); }
+
+    /* ── HERO ── */
+    #hero {
+      min-height: 92vh;
+      display: flex; flex-direction: column; justify-content: center;
+      background: var(--espresso);
+      padding: var(--sp-2xl) var(--sp-xl);
+      max-width: 100%;
+      position: relative;
+      overflow: hidden;
+    }
+    #hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(ellipse 70% 60% at 80% 50%, rgba(200,149,42,.14) 0%, transparent 70%),
+        radial-gradient(ellipse 40% 40% at 20% 80%, rgba(200,149,42,.08) 0%, transparent 60%);
+    }
+    #hero .inner {
+      position: relative; z-index: 1;
+      max-width: 1160px; margin: 0 auto; width: 100%;
+    }
+    #hero .eyebrow {
+      font-family: var(--font-sans);
+      font-size: .68rem;
+      font-weight: 500;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: var(--sp-lg);
+    }
+    #hero h1 { color: var(--cream); font-size: clamp(4rem, 9vw, 8rem); }
+    #hero .sub {
+      font-family: var(--font-serif);
+      font-size: clamp(1rem, 2vw, 1.4rem);
+      font-style: italic;
+      color: var(--sand);
+      margin-top: var(--sp-md);
+      font-weight: 300;
+    }
+    #hero .meta {
+      margin-top: var(--sp-xl);
+      display: flex; gap: var(--sp-xl);
+    }
+    #hero .meta-item span {
+      display: block;
+      font-size: .62rem;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: var(--sp-xs);
+    }
+    #hero .meta-item strong {
+      font-family: var(--font-serif);
+      font-size: 1.1rem;
+      font-style: italic;
+      color: var(--cream);
+      font-weight: 400;
+    }
+
+    /* ── LOGO SECTION ── */
+    .logo-showcase {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--sp-lg);
+      margin-top: var(--sp-lg);
+    }
+    .logo-card {
+      border-radius: 12px;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      padding: var(--sp-xl) var(--sp-lg);
+      gap: var(--sp-md);
+    }
+    .logo-card.light { background: var(--cream-warm); border: 1px solid rgba(200,149,42,.2); }
+    .logo-card.dark  { background: var(--espresso); }
+    .logo-card.gold  { background: var(--gold); }
+    .logo-disc {
+      width: 120px; height: 120px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .logo-disc.white { background: #fff; box-shadow: var(--shadow-md); }
+    .logo-disc.dark  { background: var(--espresso); }
+    .logo-disc.gold  { background: var(--gold); }
+    .logo-text {
+      font-family: var(--font-script);
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+    .logo-text.dark  { color: var(--espresso); }
+    .logo-text.light { color: var(--cream); }
+    .logo-text.gold  { color: var(--gold); }
+    .logo-desc {
+      font-size: .65rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      text-align: center;
+    }
+    .logo-desc.on-dark  { color: var(--sand); }
+    .logo-desc.on-light { color: var(--espresso-mid); }
+    .logo-desc.on-gold  { color: var(--espresso); }
+
+    /* ── COLOR SECTION ── */
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: var(--sp-md);
+      margin-top: var(--sp-lg);
+    }
+    .swatch {
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+    .swatch-color {
+      height: 100px;
+      width: 100%;
+    }
+    .swatch-info {
+      background: #fff;
+      padding: var(--sp-sm) var(--sp-md);
+    }
+    .swatch-name {
+      font-size: .7rem;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--espresso);
+      display: block;
+    }
+    .swatch-hex {
+      font-size: .75rem;
+      color: var(--espresso-mid);
+      font-family: 'Courier New', monospace;
+    }
+    .swatch-use {
+      font-size: .65rem;
+      color: var(--sand);
+      display: block;
+      margin-top: 2px;
+    }
+
+    /* ── TYPOGRAPHY SECTION ── */
+    .type-samples { display: flex; flex-direction: column; gap: var(--sp-xl); margin-top: var(--sp-lg); }
+    .type-row {
+      display: grid; grid-template-columns: 220px 1fr;
+      gap: var(--sp-lg); align-items: start;
+      padding-bottom: var(--sp-xl);
+      border-bottom: 1px solid rgba(28,18,10,.06);
+    }
+    .type-meta { }
+    .type-meta .label {
+      font-size: .62rem; letter-spacing: .18em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: var(--sp-sm);
+    }
+    .type-meta .name { font-size: .9rem; font-weight: 500; color: var(--espresso); }
+    .type-meta .role { font-size: .75rem; color: var(--espresso-mid); margin-top: 2px; }
+    .type-meta .weights { font-size: .7rem; color: var(--sand); margin-top: var(--sp-sm); }
+    .type-sample-script { font-family: var(--font-script); font-size: 3.5rem; font-weight: 700; color: var(--espresso); line-height: 1.1; }
+    .type-sample-serif  { font-family: var(--font-serif);  font-size: 2.2rem; font-weight: 300; font-style: italic; color: var(--espresso); line-height: 1.2; }
+    .type-sample-sans   { font-family: var(--font-sans);   font-size: 1rem;   font-weight: 300; letter-spacing: .06em; color: var(--charcoal); line-height: 1.8; }
+
+    .type-scale {
+      margin-top: var(--sp-xl);
+      background: var(--cream-warm);
+      border-radius: 12px;
+      padding: var(--sp-lg) var(--sp-xl);
+    }
+    .scale-row {
+      display: flex; align-items: baseline; gap: var(--sp-lg);
+      padding: var(--sp-sm) 0;
+      border-bottom: 1px solid rgba(28,18,10,.06);
+    }
+    .scale-row:last-child { border-bottom: none; }
+    .scale-label { font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; color: var(--gold); width: 60px; flex-shrink: 0; }
+    .scale-size  { font-size: .68rem; color: var(--sand); width: 50px; flex-shrink: 0; font-family: monospace; }
+
+    /* ── COMPONENTS ── */
+    .component-row {
+      display: flex; flex-wrap: wrap; gap: var(--sp-lg);
+      margin-top: var(--sp-lg); align-items: flex-start;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; gap: var(--sp-sm);
+      border: none; cursor: pointer;
+      font-family: var(--font-sans); font-weight: 500;
+      font-size: .72rem; letter-spacing: .14em; text-transform: uppercase;
+      text-decoration: none;
+      transition: all .25s ease;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: var(--espresso);
+      padding: 14px 32px;
+      border-radius: 2px;
+      box-shadow: 0 4px 16px rgba(200,149,42,.3);
+    }
+    .btn-primary:hover { background: var(--gold-light); box-shadow: 0 6px 24px rgba(200,149,42,.4); transform: translateY(-1px); }
+    .btn-outline {
+      background: transparent;
+      color: var(--espresso);
+      padding: 13px 31px;
+      border-radius: 2px;
+      border: 1.5px solid var(--espresso);
+    }
+    .btn-outline:hover { background: var(--espresso); color: var(--cream); }
+    .btn-ghost-light {
+      background: transparent;
+      color: var(--cream);
+      padding: 13px 31px;
+      border-radius: 2px;
+      border: 1.5px solid rgba(247,242,230,.4);
+    }
+    .btn-ghost-light:hover { border-color: var(--gold); color: var(--gold); }
+    .btn-text {
+      background: none; color: var(--gold); padding: 8px 0;
+      border-bottom: 1px solid var(--gold);
+      border-radius: 0;
+    }
+    .btn-text:hover { color: var(--gold-deep); border-color: var(--gold-deep); }
+
+    /* Cards */
+    .cards-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-lg); margin-top: var(--sp-lg); }
+    .card {
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      background: #fff;
+    }
+    .card-img {
+      height: 180px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: var(--font-script);
+      font-size: 1.8rem;
+      color: #fff;
+      background: var(--espresso);
+      position: relative;
+      overflow: hidden;
+    }
+    .card-img.food { background: linear-gradient(135deg, #D4C09A 0%, #C8952A22 100%); color: var(--espresso); }
+    .card-img.interior { background: linear-gradient(135deg, #3B2A18 0%, #1C120A 100%); }
+    .card-img.outdoor { background: linear-gradient(135deg, #6B7C5A 0%, #3B5A2A 100%); }
+    .card-img .overlay-text { position: relative; z-index: 1; }
+    .card-body { padding: var(--sp-md) var(--sp-lg); }
+    .card-tag {
+      font-size: .6rem; letter-spacing: .16em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: var(--sp-xs);
+    }
+    .card-title {
+      font-family: var(--font-serif); font-size: 1.2rem; font-style: italic;
+      font-weight: 400; color: var(--espresso); margin-bottom: var(--sp-xs);
+    }
+    .card-desc { font-size: .8rem; color: var(--espresso-mid); line-height: 1.6; }
+
+    /* Badge / Tag */
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 2px;
+      font-size: .62rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+    }
+    .badge-gold { background: rgba(200,149,42,.12); color: var(--gold-deep); border: 1px solid rgba(200,149,42,.3); }
+    .badge-dark { background: var(--espresso); color: var(--cream); }
+    .badge-outline { background: transparent; color: var(--espresso-mid); border: 1px solid var(--sand); }
+
+    /* Input */
+    .input-demo {
+      display: flex; flex-direction: column; gap: var(--sp-sm); max-width: 320px;
+    }
+    .field-label {
+      font-size: .65rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--espresso-mid);
+    }
+    .field-input {
+      padding: 12px 16px;
+      border: 1.5px solid var(--cream-warm);
+      border-radius: 4px;
+      background: #fff;
+      font-family: var(--font-sans); font-size: .85rem; color: var(--charcoal);
+      outline: none;
+      transition: border .2s;
+    }
+    .field-input:focus { border-color: var(--gold); }
+    .field-input::placeholder { color: var(--sand); }
+
+    /* ── IMAGERY RULES ── */
+    .imagery-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--sp-sm);
+      margin-top: var(--sp-lg);
+    }
+    .img-rule {
+      border-radius: 8px; overflow: hidden; position: relative;
+    }
+    .img-rule .img-block {
+      height: 160px; width: 100%;
+      display: flex; align-items: flex-end;
+      padding: var(--sp-sm);
+    }
+    .img-rule .img-label {
+      font-size: .6rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+      padding: 4px 8px; border-radius: 2px;
+    }
+    .do   { background: linear-gradient(135deg, #D4C09A55, #C8952A33); }
+    .dont { background: linear-gradient(135deg, #3B2A1833, #1C120A55); filter: saturate(.3); }
+    .do   .img-label { background: #2d6a4f; color: #fff; }
+    .dont .img-label { background: #9b2226; color: #fff; }
+    .img-rule p { padding: var(--sp-sm) var(--sp-md); font-size: .75rem; color: var(--espresso-mid); background: var(--cream-warm); border-radius: 0 0 8px 8px; margin: 0; max-width: 100%; }
+
+    /* ── VOICE & TONE ── */
+    .voice-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-lg); margin-top: var(--sp-lg); }
+    .voice-card {
+      background: var(--cream-warm); border-radius: 10px; padding: var(--sp-lg);
+    }
+    .voice-card h3 { color: var(--gold); margin-bottom: var(--sp-md); }
+    .voice-card ul { list-style: none; }
+    .voice-card ul li {
+      padding: var(--sp-sm) 0;
+      border-bottom: 1px solid rgba(28,18,10,.06);
+      font-size: .85rem; color: var(--espresso-mid);
+      padding-left: var(--sp-md); position: relative;
+    }
+    .voice-card ul li::before {
+      content: '—'; position: absolute; left: 0; color: var(--gold);
+    }
+
+    /* ── SPACING / LAYOUT ── */
+    .spacing-row { display: flex; align-items: flex-end; gap: var(--sp-lg); flex-wrap: wrap; margin-top: var(--sp-lg); }
+    .spacing-item { display: flex; flex-direction: column; align-items: center; gap: var(--sp-sm); }
+    .spacing-block { background: var(--gold); border-radius: 2px; width: 40px; }
+    .spacing-label { font-size: .62rem; letter-spacing: .1em; text-transform: uppercase; color: var(--espresso-mid); }
+    .spacing-value { font-family: monospace; font-size: .7rem; color: var(--gold-deep); }
+
+    /* ── MOTION ── */
+    .motion-demo {
+      display: flex; gap: var(--sp-lg); flex-wrap: wrap; margin-top: var(--sp-lg);
+    }
+    .motion-card {
+      background: var(--cream-warm); border-radius: 10px; padding: var(--sp-lg);
+      width: 220px;
+    }
+    .motion-card h3 { margin-bottom: var(--sp-sm); font-size: .65rem; }
+    .motion-card .val { font-family: monospace; font-size: .8rem; color: var(--gold-deep); }
+    .motion-card .desc { font-size: .75rem; color: var(--espresso-mid); margin-top: var(--sp-xs); }
+
+    /* ── DO DON'T RULES ── */
+    .rules-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--sp-lg); margin-top: var(--sp-lg); }
+    .rules-card { border-radius: 10px; padding: var(--sp-lg); }
+    .rules-card.do-card { background: #f0f7f4; border-left: 3px solid #2d6a4f; }
+    .rules-card.dont-card { background: #fdf0f0; border-left: 3px solid #9b2226; }
+    .rules-card h3 { margin-bottom: var(--sp-md); }
+    .rules-card.do-card h3 { color: #2d6a4f; }
+    .rules-card.dont-card h3 { color: #9b2226; }
+    .rules-card ul { list-style: none; }
+    .rules-card ul li { font-size: .82rem; color: var(--espresso-mid); padding: 6px 0 6px var(--sp-md); position: relative; border-bottom: 1px solid rgba(28,18,10,.05); }
+    .rules-card.do-card ul li::before   { content: '✓'; position: absolute; left: 0; color: #2d6a4f; font-weight: bold; }
+    .rules-card.dont-card ul li::before { content: '✕'; position: absolute; left: 0; color: #9b2226; font-weight: bold; }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--espresso);
+      padding: var(--sp-xl);
+      text-align: center;
+    }
+    footer .wordmark { font-family: var(--font-script); font-size: 2.4rem; color: var(--gold); margin-bottom: var(--sp-sm); }
+    footer .tagline  { font-family: var(--font-serif); font-size: .95rem; font-style: italic; color: var(--sand); margin-bottom: var(--sp-lg); }
+    footer .meta     { font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; color: rgba(212,192,154,.4); }
+
+    /* ── UTILITY ── */
+    .divider {
+      width: 48px; height: 2px; background: var(--gold);
+      margin: var(--sp-md) 0 var(--sp-lg);
+    }
+    .tag-row { display: flex; flex-wrap: wrap; gap: var(--sp-sm); margin-top: var(--sp-md); }
+    .chip {
+      padding: 6px 14px; border-radius: 20px;
+      font-size: .65rem; font-weight: 500; letter-spacing: .1em; text-transform: uppercase;
+      background: rgba(200,149,42,.1); color: var(--gold-deep);
+      border: 1px solid rgba(200,149,42,.25);
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="brand">OneTen</div>
+  <ul>
+    <li><a href="#identity">Identity</a></li>
+    <li><a href="#colors">Colors</a></li>
+    <li><a href="#typography">Typography</a></li>
+    <li><a href="#components">Components</a></li>
+    <li><a href="#imagery">Imagery</a></li>
+    <li><a href="#voice">Voice</a></li>
+    <li><a href="#rules">Rules</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="inner">
+    <div class="eyebrow">Brand Style Guide · 2026</div>
+    <h1>Cafe OneTen</h1>
+    <p class="sub">Warm. Artisanal. Rooted in nature. An upscale cafe experience in the heart of Nallagandla.</p>
+    <div class="meta">
+      <div class="meta-item"><span>Location</span><strong>Hyderabad, India</strong></div>
+      <div class="meta-item"><span>Category</span><strong>Restaurant & Cafe</strong></div>
+      <div class="meta-item"><span>Opened</span><strong>November 2025</strong></div>
+      <div class="meta-item"><span>Aesthetic</span><strong>Botanical Luxe</strong></div>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND IDENTITY -->
+<section id="identity">
+  <div class="section-label">01 — Brand Identity</div>
+  <h2>The OneTen Story</h2>
+  <div class="divider"></div>
+  <p>Cafe OneTen is a three-storey botanical cafe in Hyderabad's Nallagandla neighbourhood. The brand is built on a tension of opposites — lush tropical greenery against crisp white marble, warm amber candlelight against cool evening air, casual neighbourhood warmth against artisanal precision.</p>
+  <p>The name "OneTen" references the building address and embodies the brand's philosophy: a single, precise destination worth returning to, expressed through the logo's clean circular badge and flowing cursive wordmark.</p>
+
+  <div class="tag-row">
+    <span class="chip">Botanical Luxe</span>
+    <span class="chip">Artisanal</span>
+    <span class="chip">Warm Intimate</span>
+    <span class="chip">European Cafe</span>
+    <span class="chip">Rooftop Dining</span>
+    <span class="chip">All-Vegetarian</span>
+    <span class="chip">Upscale Casual</span>
+  </div>
+
+  <h3 style="margin-top: var(--sp-xl);">Logo Variants</h3>
+  <div class="logo-showcase">
+    <!-- Primary: on light -->
+    <div class="logo-card light">
+      <div class="logo-disc white">
+        <span class="logo-text dark">OneTen</span>
+      </div>
+      <span class="logo-desc on-light">Primary — on light backgrounds</span>
+    </div>
+    <!-- Reversed: on dark -->
+    <div class="logo-card dark">
+      <div class="logo-disc white" style="background: transparent; border: 1.5px solid rgba(247,242,230,.25);">
+        <span class="logo-text light">OneTen</span>
+      </div>
+      <span class="logo-desc on-dark">Reversed — on dark / espresso</span>
+    </div>
+    <!-- Gold: hero / promotional -->
+    <div class="logo-card dark" style="background: var(--espresso);">
+      <div class="logo-disc" style="background: transparent;">
+        <span class="logo-text gold" style="font-size: 2.6rem;">OneTen</span>
+      </div>
+      <span class="logo-desc on-dark">Gold accent — launch & promotional</span>
+    </div>
+  </div>
+
+  <div style="margin-top: var(--sp-xl); background: var(--cream-warm); border-radius: 10px; padding: var(--sp-lg);">
+    <h3>Logo Anatomy</h3>
+    <p style="margin-bottom: 0;">The logo consists of two elements: <strong>a circular disc</strong> (representing the round, welcoming nature of a gathering place) and the <strong>cursive "OneTen" wordmark</strong> in a flowing script that evokes handwritten menus and personal warmth. The disc may appear as a physical signage element (lit from behind at night) or as a flat badge in digital contexts. Minimum clear space = ½ the disc radius on all sides.</p>
+  </div>
+</section>
+
+<!-- COLORS -->
+<section id="colors">
+  <div class="section-label">02 — Color System</div>
+  <h2>The Palette</h2>
+  <div class="divider"></div>
+  <p>Drawn directly from the cafe's physical environment: the amber gold of the launch poster script, the deep espresso of the interiors and furniture, the cream of the walls and marble plates, and the sage of the lush tropical plants at the entrance.</p>
+
+  <div class="palette-grid">
+    <div class="swatch">
+      <div class="swatch-color" style="background:#C8952A;"></div>
+      <div class="swatch-info">
+        <span class="swatch-name">Brand Gold</span>
+        <span class="swatch-hex">#C8952A</span>
+        <span class="swatch-use">Logo script, CTAs, accents</span>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#E8B84B;"></div>
+      <div class="swatch-info">
+        <span class="swatch-name">Gold Light</span>
+        <span class="swatch-hex">#E8B84B</span>
+        <span class="swatch-use">Hover states, highlights</span>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#9A6E18;"></div>
+      <div class="swatch-info">
+        <span class="swatch-name">Gold Deep</span>
+        <span class="swatch-hex">#9A6E18</span>
+        <span class="swatch-use">Active states, pressed</span>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#1C120A;"></div>
+      <div class="swatch-info">
+        <span class="swatch-name">Espresso</span>
+        <span class="swatch-hex">#1C120A</span>
+        <span class="swatch-use">Logo text, nav, dark bg</span>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#3B2A18;"></div>
+      <div class="swatch-info">
+        <span class="swatch-name">Espresso Mid</span>
+        <span class="swatch-hex">#3B2A18</span>
+        <span class="swatch-use">Body text on light bg</span>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#F7F2E6;"></div>
+      <div class="swatch-info">
+        <span class="swatch-name">Cream</span>
+        <span class="swatch-hex">#F7F2E6</span>
+        <span class="swatch-use">Page backgrounds, logo disc</span>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#EDE4D0; border: 1px solid #D4C09A;"></div>
+      <div class="swatch-info">
+        <span class="swatch-name">Cream Warm</span>
+        <span class="swatch-hex">#EDE4D0</span>
+        <span class="swatch-use">Cards, section fills</span>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#D4C09A;"></div>
+      <div class="swatch-info">
+        <span class="swatch-name">Sand</span>
+        <span class="swatch-hex">#D4C09A</span>
+        <span class="swatch-use">Borders, muted text</span>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#6B7C5A;"></div>
+      <div class="swatch-info">
+        <span class="swatch-name">Sage</span>
+        <span class="swatch-hex">#6B7C5A</span>
+        <span class="swatch-use">Botanical accents, icons</span>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#F5F3EF; border: 1px solid #E0DDD8;"></div>
+      <div class="swatch-info">
+        <span class="swatch-name">Marble</span>
+        <span class="swatch-hex">#F5F3EF</span>
+        <span class="swatch-use">Food card backgrounds</span>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#2C2825;"></div>
+      <div class="swatch-info">
+        <span class="swatch-name">Charcoal</span>
+        <span class="swatch-hex">#2C2825</span>
+        <span class="swatch-use">Long-form body copy</span>
+      </div>
+    </div>
+    <div class="swatch">
+      <div class="swatch-color" style="background:#FFFFFF; border: 1px solid #E0DDD8;"></div>
+      <div class="swatch-info">
+        <span class="swatch-name">Pure White</span>
+        <span class="swatch-hex">#FFFFFF</span>
+        <span class="swatch-use">Logo disc, plate surfaces</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Color combinations -->
+  <h3 style="margin-top: var(--sp-xl);">Approved Combinations</h3>
+  <div style="display: grid; grid-template-columns: repeat(4,1fr); gap: var(--sp-md); margin-top: var(--sp-md);">
+    <div style="border-radius:8px; overflow:hidden; box-shadow: var(--shadow-sm);">
+      <div style="background:#1C120A; padding:var(--sp-lg); text-align:center;">
+        <div style="font-family:var(--font-script); font-size:1.6rem; color:#C8952A;">OneTen</div>
+        <div style="font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; color:#D4C09A; margin-top:4px;">Espresso + Gold</div>
+      </div>
+      <div style="background:#fff; padding:6px 12px; font-size:.65rem; color:#6B5A3A; text-align:center;">Primary brand combination</div>
+    </div>
+    <div style="border-radius:8px; overflow:hidden; box-shadow: var(--shadow-sm);">
+      <div style="background:#F7F2E6; padding:var(--sp-lg); text-align:center;">
+        <div style="font-family:var(--font-script); font-size:1.6rem; color:#1C120A;">OneTen</div>
+        <div style="font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; color:#9A6E18; margin-top:4px;">Cream + Espresso</div>
+      </div>
+      <div style="background:#fff; padding:6px 12px; font-size:.65rem; color:#6B5A3A; text-align:center;">Print & stationery</div>
+    </div>
+    <div style="border-radius:8px; overflow:hidden; box-shadow: var(--shadow-sm);">
+      <div style="background:#C8952A; padding:var(--sp-lg); text-align:center;">
+        <div style="font-family:var(--font-script); font-size:1.6rem; color:#1C120A;">OneTen</div>
+        <div style="font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; color:#3B2A18; margin-top:4px;">Gold bg + Espresso</div>
+      </div>
+      <div style="background:#fff; padding:6px 12px; font-size:.65rem; color:#6B5A3A; text-align:center;">Promotional / launch</div>
+    </div>
+    <div style="border-radius:8px; overflow:hidden; box-shadow: var(--shadow-sm);">
+      <div style="background:#EDE4D0; padding:var(--sp-lg); text-align:center;">
+        <div style="font-family:var(--font-sans); font-size:.75rem; letter-spacing:.14em; text-transform:uppercase; font-weight:500; color:#3B2A18;">Reserve a Table</div>
+        <div style="font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; color:#9A6E18; margin-top:4px;">Cream Warm + Espresso Mid</div>
+      </div>
+      <div style="background:#fff; padding:6px 12px; font-size:.65rem; color:#6B5A3A; text-align:center;">UI cards & sections</div>
+    </div>
+  </div>
+</section>
+
+<!-- TYPOGRAPHY -->
+<section id="typography">
+  <div class="section-label">03 — Typography</div>
+  <h2>Type System</h2>
+  <div class="divider"></div>
+  <p>Three typefaces reflect OneTen's layered personality: a script for warmth and identity, an italic serif for editorial elegance, and a geometric sans for clarity and navigation.</p>
+
+  <div class="type-samples">
+    <!-- Script -->
+    <div class="type-row">
+      <div class="type-meta">
+        <div class="label">Typeface 01</div>
+        <div class="name">Dancing Script</div>
+        <div class="role">Brand Identity · Logo · Hero headings</div>
+        <div class="weights">Weights: 400, 600, 700</div>
+      </div>
+      <div>
+        <div class="type-sample-script">Cafe OneTen</div>
+        <div class="type-sample-script" style="font-size:1.8rem; color:var(--gold); margin-top: 8px;">See you then at OneTen</div>
+      </div>
+    </div>
+    <!-- Serif -->
+    <div class="type-row">
+      <div class="type-meta">
+        <div class="label">Typeface 02</div>
+        <div class="name">Cormorant Garamond</div>
+        <div class="role">Section titles · Pull quotes · Menu headers</div>
+        <div class="weights">Weights: 300, 400, 500 (all italic)</div>
+      </div>
+      <div>
+        <div class="type-sample-serif">Artisanal cuisine, crafted with intention.</div>
+        <div class="type-sample-serif" style="font-size:1.3rem; color:var(--gold-deep); margin-top:8px;">Deconstructed Tiramisu · Zucchini Zingz · Cajun Pasta</div>
+      </div>
+    </div>
+    <!-- Sans -->
+    <div class="type-row">
+      <div class="type-meta">
+        <div class="label">Typeface 03</div>
+        <div class="name">Jost</div>
+        <div class="role">Body copy · Navigation · Labels · UI</div>
+        <div class="weights">Weights: 200, 300, 400, 500, 600</div>
+      </div>
+      <div>
+        <div class="type-sample-sans">Opening our doors at Nallagandla on 2nd November 2025. A three-storey botanical cafe offering rooftop dining, artisanal coffee, and an all-vegetarian menu inspired by global flavours.</div>
+        <div style="font-family:var(--font-sans); font-size:.7rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); margin-top:12px;">Mon – Thu  8 AM – 10:30 PM &nbsp;·&nbsp; Fri – Sun  8 AM – 11 PM</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Type scale -->
+  <div class="type-scale" style="margin-top: var(--sp-xl);">
+    <h3>Type Scale</h3>
+    <div class="scale-row">
+      <span class="scale-label">Display</span>
+      <span class="scale-size">5–8rem</span>
+      <span style="font-family:var(--font-script); font-size:3.5rem; color:var(--espresso); line-height:1;">OneTen</span>
+    </div>
+    <div class="scale-row">
+      <span class="scale-label">H1</span>
+      <span class="scale-size">2.4rem</span>
+      <span style="font-family:var(--font-serif); font-size:2.4rem; font-style:italic; font-weight:300; color:var(--espresso);">Botanical Luxe Dining</span>
+    </div>
+    <div class="scale-row">
+      <span class="scale-label">H2</span>
+      <span class="scale-size">1.8rem</span>
+      <span style="font-family:var(--font-serif); font-size:1.8rem; font-style:italic; font-weight:300; color:var(--espresso);">Our Menu</span>
+    </div>
+    <div class="scale-row">
+      <span class="scale-label">H3</span>
+      <span class="scale-size">.75rem</span>
+      <span style="font-family:var(--font-sans); font-size:.75rem; font-weight:600; letter-spacing:.18em; text-transform:uppercase; color:var(--espresso);">Starters & Small Plates</span>
+    </div>
+    <div class="scale-row">
+      <span class="scale-label">Body</span>
+      <span class="scale-size">.9rem</span>
+      <span style="font-family:var(--font-sans); font-size:.9rem; font-weight:300; color:var(--charcoal);">A warm, serene ambience with rooftop seating and free Wi-Fi.</span>
+    </div>
+    <div class="scale-row">
+      <span class="scale-label">Caption</span>
+      <span class="scale-size">.65rem</span>
+      <span style="font-family:var(--font-sans); font-size:.65rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold);">Reserve · Dine In · Takeout</span>
+    </div>
+  </div>
+</section>
+
+<!-- COMPONENTS -->
+<section id="components">
+  <div class="section-label">04 — Components</div>
+  <h2>UI Components</h2>
+  <div class="divider"></div>
+
+  <!-- Buttons -->
+  <h3>Buttons</h3>
+  <div class="component-row">
+    <a class="btn btn-primary">Reserve a Table</a>
+    <a class="btn btn-outline">View Menu</a>
+    <a class="btn btn-ghost-light" style="background:var(--espresso);">Follow Us</a>
+    <a class="btn btn-text">See All Reviews</a>
+  </div>
+  <div style="background:var(--cream-warm); border-radius:8px; padding:var(--sp-md); margin-top:var(--sp-md); font-size:.75rem; color:var(--espresso-mid);">
+    <strong>Button rules:</strong> No border-radius curves over 4px on filled buttons (squared precision). Uppercase, tracked labels at .14em. Gold primary only for conversion CTAs (Reserve, Book, Order). Outline for secondary actions. Ghost for dark-background sections.
+  </div>
+
+  <!-- Cards -->
+  <h3 style="margin-top: var(--sp-xl);">Cards</h3>
+  <div class="cards-row">
+    <div class="card">
+      <div class="card-img food"><span class="overlay-text">🍕 Pizza</span></div>
+      <div class="card-body">
+        <div class="card-tag">Main Course</div>
+        <div class="card-title">Paneer & Spinach Pizza</div>
+        <div class="card-desc">Wood-fired on our signature base with shaved Parmesan, olives, and house pesto.</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img interior"><span class="overlay-text">Rooftop</span></div>
+      <div class="card-body">
+        <div class="card-tag">Experience</div>
+        <div class="card-title">Evening Rooftop Seating</div>
+        <div class="card-desc">Open-air dining under the Hyderabad sky. Peak hours 6–8 PM on weekends.</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-img outdoor"><span class="overlay-text">Botanical</span></div>
+      <div class="card-body">
+        <div class="card-tag">Dessert</div>
+        <div class="card-title">Deconstructed Tiramisu</div>
+        <div class="card-desc">Ladyfinger wafers, mascarpone cream, cocoa dusting, and a golden tuile leaf.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Badges -->
+  <h3 style="margin-top: var(--sp-xl);">Badges & Tags</h3>
+  <div class="component-row" style="align-items:center;">
+    <span class="badge badge-gold">Vegetarian</span>
+    <span class="badge badge-gold">Vegan Option</span>
+    <span class="badge badge-dark">Chef's Special</span>
+    <span class="badge badge-outline">New on Menu</span>
+    <span class="badge badge-outline">Seasonal</span>
+  </div>
+
+  <!-- Input -->
+  <h3 style="margin-top: var(--sp-xl);">Form Fields</h3>
+  <div class="component-row">
+    <div class="input-demo">
+      <label class="field-label">Name</label>
+      <input class="field-input" type="text" placeholder="Your name" />
+    </div>
+    <div class="input-demo">
+      <label class="field-label">Date & Time</label>
+      <input class="field-input" type="text" placeholder="DD / MM / YYYY · 7:00 PM" />
+    </div>
+    <div class="input-demo">
+      <label class="field-label">Party size</label>
+      <input class="field-input" type="text" placeholder="2 guests" />
+    </div>
+  </div>
+
+  <!-- Spacing -->
+  <h3 style="margin-top: var(--sp-xl);">Spacing Scale</h3>
+  <div class="spacing-row">
+    <div class="spacing-item"><div class="spacing-block" style="height:4px;"></div><span class="spacing-value">4px</span><span class="spacing-label">XS</span></div>
+    <div class="spacing-item"><div class="spacing-block" style="height:8px;"></div><span class="spacing-value">8px</span><span class="spacing-label">SM</span></div>
+    <div class="spacing-item"><div class="spacing-block" style="height:16px;"></div><span class="spacing-value">16px</span><span class="spacing-label">MD</span></div>
+    <div class="spacing-item"><div class="spacing-block" style="height:32px;"></div><span class="spacing-value">32px</span><span class="spacing-label">LG</span></div>
+    <div class="spacing-item"><div class="spacing-block" style="height:64px;"></div><span class="spacing-value">64px</span><span class="spacing-label">XL</span></div>
+    <div class="spacing-item"><div class="spacing-block" style="height:96px;"></div><span class="spacing-value">96px</span><span class="spacing-label">2XL</span></div>
+  </div>
+
+  <!-- Motion -->
+  <h3 style="margin-top: var(--sp-xl);">Motion & Transitions</h3>
+  <div class="motion-demo">
+    <div class="motion-card"><h3>Default</h3><div class="val">250ms ease</div><div class="desc">Buttons, links, colour changes</div></div>
+    <div class="motion-card"><h3>Reveal</h3><div class="val">400ms ease-out</div><div class="desc">Cards, modals entering view</div></div>
+    <div class="motion-card"><h3>Exit</h3><div class="val">200ms ease-in</div><div class="desc">Tooltips, overlays dismissing</div></div>
+    <div class="motion-card"><h3>Lift</h3><div class="val">translateY(-2px)</div><div class="desc">Card hover, button hover lift</div></div>
+  </div>
+</section>
+
+<!-- IMAGERY -->
+<section id="imagery">
+  <div class="section-label">05 — Imagery</div>
+  <h2>Photography Style</h2>
+  <div class="divider"></div>
+  <p>All owner photography follows three consistent principles extracted directly from the 39 published images: <strong>natural warm light</strong>, <strong>marble or dark-wood surfaces</strong>, and <strong>tight, centred composition</strong> with generous negative space.</p>
+
+  <div style="display: grid; grid-template-columns: repeat(2,1fr); gap: var(--sp-lg); margin-top: var(--sp-lg);">
+    <div style="background: var(--cream-warm); border-radius:10px; padding: var(--sp-lg);">
+      <h3>Food Photography</h3>
+      <ul style="list-style:none; margin-top:var(--sp-md);">
+        <li style="padding: 8px 0; border-bottom: 1px solid rgba(28,18,10,.06); font-size:.85rem; color:var(--espresso-mid);">✓ Shoot on white marble or warm sand surface</li>
+        <li style="padding: 8px 0; border-bottom: 1px solid rgba(28,18,10,.06); font-size:.85rem; color:var(--espresso-mid);">✓ Natural window light or warm late-afternoon golden hour</li>
+        <li style="padding: 8px 0; border-bottom: 1px solid rgba(28,18,10,.06); font-size:.85rem; color:var(--espresso-mid);">✓ Top-down or 3/4 angle — never straight-on at plate level</li>
+        <li style="padding: 8px 0; border-bottom: 1px solid rgba(28,18,10,.06); font-size:.85rem; color:var(--espresso-mid);">✓ White ceramic plates or natural wood boards only</li>
+        <li style="padding: 8px 0; border-bottom: 1px solid rgba(28,18,10,.06); font-size:.85rem; color:var(--espresso-mid);">✓ Include a fresh herb or edible garnish in frame</li>
+        <li style="padding: 8px 0; font-size:.85rem; color:var(--espresso-mid);">✓ Portrait orientation (4:5) for social; landscape for web hero</li>
+      </ul>
+    </div>
+    <div style="background: var(--cream-warm); border-radius:10px; padding: var(--sp-lg);">
+      <h3>Space Photography</h3>
+      <ul style="list-style:none; margin-top:var(--sp-md);">
+        <li style="padding: 8px 0; border-bottom: 1px solid rgba(28,18,10,.06); font-size:.85rem; color:var(--espresso-mid);">✓ Shoot exterior at golden hour or after dark (warm facade lighting)</li>
+        <li style="padding: 8px 0; border-bottom: 1px solid rgba(28,18,10,.06); font-size:.85rem; color:var(--espresso-mid);">✓ Show rooftop glass structure to signal the multi-level experience</li>
+        <li style="padding: 8px 0; border-bottom: 1px solid rgba(28,18,10,.06); font-size:.85rem; color:var(--espresso-mid);">✓ Frame tropical plants prominently — they define the brand feel</li>
+        <li style="padding: 8px 0; border-bottom: 1px solid rgba(28,18,10,.06); font-size:.85rem; color:var(--espresso-mid);">✓ Interior: capture flower-petal pendant lamps as signature element</li>
+        <li style="padding: 8px 0; border-bottom: 1px solid rgba(28,18,10,.06); font-size:.85rem; color:var(--espresso-mid);">✓ Tables with candles / bud vases — always styled, never bare</li>
+        <li style="padding: 8px 0; font-size:.85rem; color:var(--espresso-mid);">✓ The arched wooden entrance door is a key brand visual — use it</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Colour treatment -->
+  <div style="margin-top: var(--sp-lg); background: var(--espresso); border-radius:10px; padding: var(--sp-lg) var(--sp-xl); display:flex; gap: var(--sp-xl); align-items:center; flex-wrap:wrap;">
+    <div>
+      <div style="font-size:.62rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); margin-bottom:8px;">Colour Grading</div>
+      <div style="font-family:var(--font-serif); font-size:1.4rem; font-style:italic; color:var(--cream);">Warm. Never cool.</div>
+    </div>
+    <div style="flex:1; min-width:240px; font-size:.82rem; color:var(--sand); line-height:1.8;">
+      All images are colour-graded to emphasise warm amber/gold tones. Avoid cool blue highlights or desaturated edits. Increase warm shadows, lift mid-tones slightly, and ensure whites trend towards cream (never clinical blue-white).
+    </div>
+    <div style="display:flex; gap:8px;">
+      <div style="width:40px; height:40px; border-radius:50%; background:#F5C060; border:2px solid #C8952A;"></div>
+      <div style="width:40px; height:40px; border-radius:50%; background:#D4A04A;"></div>
+      <div style="width:40px; height:40px; border-radius:50%; background:#8B5E1A;"></div>
+    </div>
+  </div>
+</section>
+
+<!-- VOICE & TONE -->
+<section id="voice">
+  <div class="section-label">06 — Voice & Tone</div>
+  <h2>Brand Voice</h2>
+  <div class="divider"></div>
+  <p>OneTen speaks like a knowledgeable friend who happens to run a beautiful cafe — warm, specific, never pretentious. The voice is confident but never cold, aspirational but always grounded in the neighbourhood.</p>
+
+  <div class="voice-grid">
+    <div class="voice-card">
+      <h3>We Are</h3>
+      <ul>
+        <li>Warm and personal — we know our guests by name</li>
+        <li>Precise — ingredients, techniques, and provenance matter</li>
+        <li>Quietly confident — no need to shout</li>
+        <li>Locally rooted — we celebrate Nallagandla and Hyderabad</li>
+        <li>Inviting — every sentence ends with an implicit "come in"</li>
+        <li>Seasonal — we reference what's fresh and what's now</li>
+      </ul>
+    </div>
+    <div class="voice-card">
+      <h3>We Are Not</h3>
+      <ul>
+        <li>Corporate or transactional — no "valued customers"</li>
+        <li>Trendy or slang-heavy — timeless over momentary</li>
+        <li>Apologetic — own the premium positioning</li>
+        <li>Verbose — fewer words, more feeling</li>
+        <li>Exclamation-mark heavy — let the food do the talking</li>
+        <li>Generic — no "delicious food, great vibes" clichés</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Copy examples -->
+  <h3 style="margin-top: var(--sp-xl);">Copy Examples</h3>
+  <div style="display:flex; flex-direction:column; gap:var(--sp-md); margin-top:var(--sp-md);">
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:var(--sp-md);">
+      <div style="background:#fdf0f0; border-radius:8px; padding:var(--sp-md); border-left:3px solid #9b2226;">
+        <div style="font-size:.6rem; letter-spacing:.14em; text-transform:uppercase; color:#9b2226; margin-bottom:8px;">Avoid</div>
+        <div style="font-size:.85rem; color:#5a3030;">"Amazing food and great vibes! Come visit us for a wonderful dining experience you'll never forget!! 😍🙌"</div>
+      </div>
+      <div style="background:#f0f7f4; border-radius:8px; padding:var(--sp-md); border-left:3px solid #2d6a4f;">
+        <div style="font-size:.6rem; letter-spacing:.14em; text-transform:uppercase; color:#2d6a4f; margin-bottom:8px;">Use</div>
+        <div style="font-size:.85rem; color:#2a4a3a;">"The zucchini zingz are back. Rooftop is open until 11 tonight."</div>
+      </div>
+    </div>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:var(--sp-md);">
+      <div style="background:#fdf0f0; border-radius:8px; padding:var(--sp-md); border-left:3px solid #9b2226;">
+        <div style="font-size:.6rem; letter-spacing:.14em; text-transform:uppercase; color:#9b2226; margin-bottom:8px;">Avoid</div>
+        <div style="font-size:.85rem; color:#5a3030;">"We are a premium all-vegetarian restaurant offering world-class cuisines."</div>
+      </div>
+      <div style="background:#f0f7f4; border-radius:8px; padding:var(--sp-md); border-left:3px solid #2d6a4f;">
+        <div style="font-size:.6rem; letter-spacing:.14em; text-transform:uppercase; color:#2d6a4f; margin-bottom:8px;">Use</div>
+        <div style="font-size:.85rem; color:#2a4a3a;">"Everything on our menu is vegetarian — because we believe great food doesn't need a compromise."</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DO / DON'T RULES -->
+<section id="rules">
+  <div class="section-label">07 — Brand Rules</div>
+  <h2>Do's & Don'ts</h2>
+  <div class="divider"></div>
+
+  <div class="rules-grid">
+    <div class="rules-card do-card">
+      <h3>Logo Do's</h3>
+      <ul>
+        <li>Use the circular disc format for signage and stickers</li>
+        <li>Use the wordmark-only form at small sizes (under 80px)</li>
+        <li>Maintain clear space of ½ disc radius on all sides</li>
+        <li>Use gold on espresso or espresso on cream only</li>
+        <li>Keep the script flowing — never stretch or condense</li>
+      </ul>
+    </div>
+    <div class="rules-card dont-card">
+      <h3>Logo Don'ts</h3>
+      <ul>
+        <li>Don't place logo on busy photographic backgrounds</li>
+        <li>Don't use any colour outside the brand palette</li>
+        <li>Don't add drop shadows or outlines to the wordmark</li>
+        <li>Don't rotate or skew the logo</li>
+        <li>Don't swap the script font for any other typeface</li>
+      </ul>
+    </div>
+    <div class="rules-card do-card">
+      <h3>Colour Do's</h3>
+      <ul>
+        <li>Lead with Espresso + Gold — it's the brand's identity pair</li>
+        <li>Use Cream as the default page/background colour</li>
+        <li>Use Sage as a botanical accent, sparingly</li>
+        <li>Warm all photography with amber grading</li>
+        <li>Use Gold only for CTAs and highlights — not body text</li>
+      </ul>
+    </div>
+    <div class="rules-card dont-card">
+      <h3>Colour Don'ts</h3>
+      <ul>
+        <li>Don't use any blue — it conflicts with the warm brand world</li>
+        <li>Don't use pure black (#000) — use Espresso (#1C120A) instead</li>
+        <li>Don't mix more than 3 palette colours in one composition</li>
+        <li>Don't apply cool/desaturated filters to food photography</li>
+        <li>Don't use Gold as a background at full saturation (too loud)</li>
+      </ul>
+    </div>
+    <div class="rules-card do-card">
+      <h3>Typography Do's</h3>
+      <ul>
+        <li>Use Dancing Script exclusively for logo and display headings</li>
+        <li>Use Cormorant Garamond italic for editorial section headers</li>
+        <li>Use Jost for all UI, navigation, body, and captions</li>
+        <li>Always track Jost uppercase labels at min .12em</li>
+        <li>Pair script headline with italic serif subhead for hierarchy</li>
+      </ul>
+    </div>
+    <div class="rules-card dont-card">
+      <h3>Typography Don'ts</h3>
+      <ul>
+        <li>Don't use Dancing Script at body text sizes (below 1.2rem)</li>
+        <li>Don't use Cormorant for UI labels or navigation</li>
+        <li>Don't mix more than 3 type sizes in one layout zone</li>
+        <li>Don't use font weights above 600 in Jost for body copy</li>
+        <li>Don't set Cormorant in non-italic — it loses its elegance</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Social media guidelines -->
+  <h3 style="margin-top: var(--sp-xl);">Social Media Templates</h3>
+  <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-md); margin-top:var(--sp-md);">
+    <div style="background:var(--espresso); border-radius:10px; aspect-ratio:1; display:flex; flex-direction:column; justify-content:flex-end; padding:var(--sp-lg); position:relative; overflow:hidden;">
+      <div style="position:absolute; top:0; left:0; right:0; height:3px; background:var(--gold);"></div>
+      <div style="font-size:.55rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); margin-bottom:6px;">Food Feature · 1:1</div>
+      <div style="font-family:var(--font-serif); font-size:1.1rem; font-style:italic; color:var(--cream);">Hero food shot, centred, marble bg</div>
+      <div style="font-family:var(--font-script); font-size:1.2rem; color:var(--gold); margin-top:6px;">OneTen</div>
+    </div>
+    <div style="background:var(--cream); border-radius:10px; aspect-ratio:1; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:var(--sp-sm); padding:var(--sp-lg); border: 1px solid var(--cream-warm);">
+      <div style="font-size:.55rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); text-align:center;">Announcement · 1:1</div>
+      <div style="font-family:var(--font-script); font-size:2rem; color:var(--espresso); text-align:center;">See you then</div>
+      <div style="font-family:var(--font-sans); font-size:.65rem; letter-spacing:.14em; text-transform:uppercase; color:var(--espresso-mid); text-align:center;">Cream bg · Sketch illustration</div>
+    </div>
+    <div style="background:linear-gradient(160deg, #1C120A 0%, #3B2A18 100%); border-radius:10px; aspect-ratio:1; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:var(--sp-sm); padding:var(--sp-lg);">
+      <div style="font-size:.55rem; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); text-align:center;">Ambiance · 4:5</div>
+      <div style="font-family:var(--font-serif); font-size:1rem; font-style:italic; color:var(--sand); text-align:center;">Evening / rooftop shots · warm grade</div>
+      <div style="width:32px; height:1px; background:var(--gold);"></div>
+      <div style="font-family:var(--font-sans); font-size:.65rem; letter-spacing:.14em; text-transform:uppercase; color:var(--sand); text-align:center;">Nallagandla · Hyderabad</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wordmark">Cafe OneTen</div>
+  <div class="tagline">Warm. Artisanal. Rooted in nature.</div>
+  <div class="meta">Brand Style Guide · Nallagandla, Hyderabad · Est. November 2025 · Version 1.0 · April 2026</div>
+</footer>
+
+</body>
+</html>
